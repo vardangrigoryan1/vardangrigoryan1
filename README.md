@@ -32,7 +32,7 @@ A website that predicts the next pass of Armenia’s first satellite — **Hayas
 
 An interactive web game featuring two of **Ani's** historic churches: the **Church of the Holy Apostles** and the **Church of St. Gregory (Gagikashen)**. *Developed with the assistance of AI*. Recreated using **real-world scale measurements** and **detailed 3D models**, the project allows users to walk through, explore, and experience the echoes of centuries past...
 
-[![Ani Churhces](https://img.shields.io/badge/Click-Ani Churches-D4AF37?style=for-the-badge)](https://bit.ly/anichurches)
+[![Ani Churhces](https://img.shields.io/badge/Click-Ani_Churches-D4AF37?style=for-the-badge)](https://bit.ly/anichurches)
 
 
 <h2 align="center" style="margin: 0;">
