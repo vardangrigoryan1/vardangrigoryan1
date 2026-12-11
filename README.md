@@ -28,6 +28,13 @@ A website that predicts the next pass of Armenia’s first satellite — **Hayas
 [![Passellite](https://img.shields.io/badge/Click-Passellite-6A7AAD?style=for-the-badge)](https://bit.ly/hayasat-1)
 
 
+## 🏛️ Ani Churches
+
+An interactive web game featuring two of **Ani's** historic churches: the **Church of the Holy Apostles** and the **Church of St. Gregory (Gagikashen)**. *Developed with the assistance of AI*. Recreated using **real-world scale measurements** and **detailed 3D models**, the project allows users to walk through, explore, and experience the echoes of centuries past...
+
+[![Ani Churhces](https://img.shields.io/badge/Click-Ani Churches-D4AF37?style=for-the-badge)](https://bit.ly/anichurches)
+
+
 <h2 align="center" style="margin: 0;">
   <strong>©Vardan Grigoryan</strong>
 </h2>
